@@ -8,3 +8,5 @@
 .footer-socials{display:flex;align-items:center;justify-content:center;gap:clamp(22px,7vw,54px)}
 .footer-socials .social-link{display:grid;place-items:center;width:48px;height:48px;border:1px solid #8c6738;border-radius:50%;color:#f0c984;text-decoration:none;transition:background .2s,color .2s,border-color .2s;flex-shrink:0}
 .footer-socials .social-link:hover,.footer-socials .social-link:focus-visible{background:#e4bc76;color:#1a100a;border-color:#f0c984;outline-offset:4px}
+
+.product.product-no-photo{min-height:112px}.product-no-photo .producttext{padding:16px}.product-no-photo .actions{margin-top:auto}.modal>div{padding-right:56px}
