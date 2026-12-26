@@ -38,89 +38,632 @@
   ],
   "products": [
     {
-      "id": "p1",
+      "id": "pos-birra-peja-zero",
       "category": "joalkoolike",
-      "name": "Limonadë",
-      "description": "Limon i freskët dhe akull",
-      "price": 2.5,
-      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=800&q=85"
+      "name": "Birra Peja Zero",
+      "description": "",
+      "price": 2,
+      "image": null
     },
     {
-      "id": "p2",
-      "category": "alkoolike",
-      "name": "Birrë e ftohtë",
-      "description": "Birrë e shërbyer e ftohtë",
+      "id": "pos-coca-cola",
+      "category": "joalkoolike",
+      "name": "Coca Cola",
+      "description": "",
+      "price": 1.5,
+      "image": null
+    },
+    {
+      "id": "pos-fructal",
+      "category": "joalkoolike",
+      "name": "Fructal",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-gazuar",
+      "category": "joalkoolike",
+      "name": "Gazuar",
+      "description": "",
+      "price": 1.5,
+      "image": null
+    },
+    {
+      "id": "pos-mjeder",
+      "category": "joalkoolike",
+      "name": "Mjeder",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-molle",
+      "category": "joalkoolike",
+      "name": "Molle",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-pjeshke",
+      "category": "joalkoolike",
+      "name": "Pjeshke",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-red-bull",
+      "category": "joalkoolike",
+      "name": "Red Bull",
+      "description": "",
       "price": 3,
-      "image": "https://images.unsplash.com/photo-1535958636474-b021ee887b13?w=800&q=85"
+      "image": null
     },
     {
-      "id": "p3",
+      "id": "pos-schwepps",
+      "category": "joalkoolike",
+      "name": "Schwepps",
+      "description": "",
+      "price": 1.5,
+      "image": null
+    },
+    {
+      "id": "pos-sprite",
+      "category": "joalkoolike",
+      "name": "Sprite",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-tonic",
+      "category": "joalkoolike",
+      "name": "Tonic",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-uje-mineral",
+      "category": "joalkoolike",
+      "name": "Uje Mineral",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-uje-natyral",
+      "category": "joalkoolike",
+      "name": "Uje Natyral",
+      "description": "",
+      "price": 0.7,
+      "image": null
+    },
+    {
+      "id": "pos-portokall",
+      "category": "joalkoolike",
+      "name": "portokall",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-vishnje",
+      "category": "joalkoolike",
+      "name": "vishnje",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-becks",
+      "category": "alkoolike",
+      "name": "Becks",
+      "description": "",
+      "price": 1.5,
+      "image": null
+    },
+    {
+      "id": "pos-budwieser",
+      "category": "alkoolike",
+      "name": "Budwieser",
+      "description": "",
+      "price": 2.5,
+      "image": null
+    },
+    {
+      "id": "pos-corona",
+      "category": "alkoolike",
+      "name": "Corona",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-heineken",
+      "category": "alkoolike",
+      "name": "Heineken",
+      "description": "",
+      "price": 2.5,
+      "image": null
+    },
+    {
+      "id": "pos-paulaner",
+      "category": "alkoolike",
+      "name": "Paulaner",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-peja-0-33",
+      "category": "alkoolike",
+      "name": "Peja 0.33",
+      "description": "",
+      "price": 1.5,
+      "image": null
+    },
+    {
+      "id": "pos-peja-0-50l",
+      "category": "alkoolike",
+      "name": "Peja 0.50l",
+      "description": "",
+      "price": 2.5,
+      "image": null
+    },
+    {
+      "id": "pos-peja-krudo",
+      "category": "alkoolike",
+      "name": "Peja Krudo",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-peja-lager",
+      "category": "alkoolike",
+      "name": "Peja Lager",
+      "description": "",
+      "price": 1.5,
+      "image": null
+    },
+    {
+      "id": "pos-raki-dardhe",
+      "category": "alkoolike",
+      "name": "Raki Dardhe",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-raki-ftoni",
+      "category": "alkoolike",
+      "name": "Raki Ftoni",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-raki-kumbulle",
+      "category": "alkoolike",
+      "name": "Raki Kumbulle",
+      "description": "",
+      "price": 1.5,
+      "image": null
+    },
+    {
+      "id": "pos-raki-rrushi",
+      "category": "alkoolike",
+      "name": "Raki Rrushi",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-raki-rushi-barik",
+      "category": "alkoolike",
+      "name": "Raki Rushi barik",
+      "description": "",
+      "price": 1.5,
+      "image": null
+    },
+    {
+      "id": "pos-somersby",
+      "category": "alkoolike",
+      "name": "Somersby",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-tuborg",
+      "category": "alkoolike",
+      "name": "Tuborg",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-cabernet-daka",
       "category": "verera",
-      "name": "Verë e kuqe",
-      "description": "Një gotë verë e përzgjedhur",
-      "price": 4,
-      "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=85"
+      "name": "Cabernet DAKA",
+      "description": "",
+      "price": 12,
+      "image": null
     },
     {
-      "id": "p4",
+      "id": "pos-canace",
+      "category": "verera",
+      "name": "Canace",
+      "description": "",
+      "price": 32,
+      "image": null
+    },
+    {
+      "id": "pos-chardonnay-daka",
+      "category": "verera",
+      "name": "Chardonnay DAKA",
+      "description": "",
+      "price": 12,
+      "image": null
+    },
+    {
+      "id": "pos-daka-187ml",
+      "category": "verera",
+      "name": "Daka 187ml",
+      "description": "",
+      "price": 2.5,
+      "image": null
+    },
+    {
+      "id": "pos-daka-reserve-0-75",
+      "category": "verera",
+      "name": "Daka Reserve 0.75",
+      "description": "",
+      "price": 20,
+      "image": null
+    },
+    {
+      "id": "pos-stonecastle-zog",
+      "category": "verera",
+      "name": "StoneCastle Zog",
+      "description": "",
+      "price": 30,
+      "image": null
+    },
+    {
+      "id": "pos-tarani",
+      "category": "verera",
+      "name": "Tarani",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-bayleis",
       "category": "whisky",
-      "name": "Whisky Premium",
-      "description": "Përzgjedhje premium",
-      "price": 6,
-      "image": "https://images.unsplash.com/photo-1527281400683-1aae777175f8?w=800&q=85"
+      "name": "Bayleis",
+      "description": "",
+      "price": 3,
+      "image": null
     },
     {
-      "id": "p5",
+      "id": "pos-bombay",
+      "category": "whisky",
+      "name": "Bombay",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-campari",
+      "category": "whisky",
+      "name": "Campari",
+      "description": "",
+      "price": 2.5,
+      "image": null
+    },
+    {
+      "id": "pos-chivas-regal",
+      "category": "whisky",
+      "name": "Chivas Regal",
+      "description": "",
+      "price": 4,
+      "image": null
+    },
+    {
+      "id": "pos-jack-daniels",
+      "category": "whisky",
+      "name": "Jack Daniels",
+      "description": "",
+      "price": 3.5,
+      "image": null
+    },
+    {
+      "id": "pos-jameson",
+      "category": "whisky",
+      "name": "Jameson",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-johhny-red-label",
+      "category": "whisky",
+      "name": "Johhny Red Label",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-jagermeister",
+      "category": "whisky",
+      "name": "Jägermeister",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-kamikaze",
+      "category": "whisky",
+      "name": "Kamikaze",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-smirnoff",
+      "category": "whisky",
+      "name": "Smirnoff",
+      "description": "",
+      "price": 2.5,
+      "image": null
+    },
+    {
+      "id": "pos-stock",
+      "category": "whisky",
+      "name": "Stock",
+      "description": "",
+      "price": 2.5,
+      "image": null
+    },
+    {
+      "id": "pos-tequila",
+      "category": "whisky",
+      "name": "Tequila",
+      "description": "",
+      "price": 2.5,
+      "image": null
+    },
+    {
+      "id": "pos-williams",
+      "category": "whisky",
+      "name": "Williams",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-atom",
       "category": "parahaje",
-      "name": "Pjatë e ftohtë",
-      "description": "Djathë, ullinj dhe shije të përzgjedhura",
-      "price": 7.5,
-      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=800&q=85"
+      "name": "Atom",
+      "description": "",
+      "price": 2.5,
+      "image": null
     },
     {
-      "id": "p6",
+      "id": "pos-brusketa",
+      "category": "parahaje",
+      "name": "Brusketa",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-chicken-fingers",
+      "category": "parahaje",
+      "name": "Chicken Fingers",
+      "description": "",
+      "price": 4,
+      "image": null
+    },
+    {
+      "id": "pos-devilled-egg",
+      "category": "parahaje",
+      "name": "Devilled Egg",
+      "description": "",
+      "price": 0.5,
+      "image": null
+    },
+    {
+      "id": "pos-djath",
+      "category": "parahaje",
+      "name": "Djath",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-djath-i-ferguar",
+      "category": "parahaje",
+      "name": "Djath i ferguar",
+      "description": "",
+      "price": 1.5,
+      "image": null
+    },
+    {
+      "id": "pos-hajvar",
+      "category": "parahaje",
+      "name": "Hajvar",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-meze-e-ftoft",
+      "category": "parahaje",
+      "name": "Meze e ftoft",
+      "description": "",
+      "price": 5,
+      "image": null
+    },
+    {
+      "id": "pos-meze-e-nxehte-m",
+      "category": "parahaje",
+      "name": "Meze e nxehte .M",
+      "description": "",
+      "price": 15,
+      "image": null
+    },
+    {
+      "id": "pos-onion-rings",
+      "category": "parahaje",
+      "name": "Onion Rings",
+      "description": "",
+      "price": 2.5,
+      "image": null
+    },
+    {
+      "id": "pos-patlixhan-i-zi",
+      "category": "parahaje",
+      "name": "Patlixhan i zi",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-pete",
+      "category": "parahaje",
+      "name": "Petë",
+      "description": "",
+      "price": 3,
+      "image": null
+    },
+    {
+      "id": "pos-pomfrit",
       "category": "parahaje",
       "name": "Pomfrit",
-      "description": "Patate të arta krokante",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-sallat",
+      "category": "parahaje",
+      "name": "Sallat",
+      "description": "",
+      "price": 2.5,
+      "image": null
+    },
+    {
+      "id": "pos-speca",
+      "category": "parahaje",
+      "name": "Speca",
+      "description": "",
+      "price": 1,
+      "image": null
+    },
+    {
+      "id": "pos-speca-me-kos",
+      "category": "parahaje",
+      "name": "Speca me kos",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-tarator",
+      "category": "parahaje",
+      "name": "Tarator",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-turshi",
+      "category": "parahaje",
+      "name": "Turshi",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-ulli",
+      "category": "parahaje",
+      "name": "Ulli",
+      "description": "",
+      "price": 2,
+      "image": null
+    },
+    {
+      "id": "pos-mish",
+      "category": "skara",
+      "name": "Mish",
+      "description": "",
+      "price": 12,
+      "image": null
+    },
+    {
+      "id": "pos-mish-vici",
+      "category": "skara",
+      "name": "Mish viçi",
+      "description": "",
+      "price": 7,
+      "image": null
+    },
+    {
+      "id": "pos-mushkeri",
+      "category": "skara",
+      "name": "Mushkeri",
+      "description": "",
       "price": 3,
-      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&q=85"
+      "image": null
     },
     {
-      "id": "p7",
+      "id": "pos-pleskavice",
       "category": "skara",
-      "name": "Pleskavicë",
-      "description": "Mish i pjekur në skarë",
-      "price": 5,
-      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=85"
+      "name": "Pleskavice",
+      "description": "",
+      "price": 4,
+      "image": null
     },
     {
-      "id": "p8",
+      "id": "pos-pule",
       "category": "skara",
-      "name": "Biftek viçi",
-      "description": "Biftek i pjekur sipas dëshirës",
-      "price": 12.9,
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=85"
-    },
-    {
-      "id": "p9",
-      "category": "skara",
-      "name": "Miks skare",
-      "description": "Përzgjedhje e specialiteteve",
-      "price": 18.9,
-      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=85"
+      "name": "Pule",
+      "description": "",
+      "price": 4,
+      "image": null
     },
     {
       "id": "qofte",
       "category": "skara",
-      "name": "Qofte shtëpie",
+      "name": "Qofte",
       "description": "Qofte të pjekura në skarë, pa garniturë. Fotografia paraqet 5 copë.",
-      "price": null,
+      "price": 1.5,
       "priceNormal": null,
       "priceLive": null,
       "unit": "copë",
       "image": "assets/qofte.webp"
+    },
+    {
+      "id": "pos-taraket-300gr",
+      "category": "skara",
+      "name": "Taraket 300gr",
+      "description": "",
+      "price": 8,
+      "image": null
+    },
+    {
+      "id": "pos-taraket-extra",
+      "category": "skara",
+      "name": "Taraket extra",
+      "description": "",
+      "price": 8,
+      "image": null
     }
   ],
-  "notice": "Fotografitë, produktet dhe çmimet janë demonstrative."
+  "notice": "Fotografitë e kategorive janë ilustruese. Fotografitë e produkteve do të plotësohen gradualisht."
 }
-
