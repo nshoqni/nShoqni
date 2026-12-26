@@ -27,13 +27,8 @@
     },
     {
       "id": "parahaje",
-      "name": "Parahaje të Ftohta",
+      "name": "Parahaje",
       "hero": "https://images.unsplash.com/photo-1547592180-85f173990554?w=1600&q=85"
-    },
-    {
-      "id": "friteza",
-      "name": "Friteza",
-      "hero": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=1600&q=85"
     },
     {
       "id": "skara",
@@ -84,7 +79,7 @@
     },
     {
       "id": "p6",
-      "category": "friteza",
+      "category": "parahaje",
       "name": "Pomfrit",
       "description": "Patate të arta krokante",
       "price": 3,
@@ -128,3 +123,4 @@
   ],
   "notice": "Fotografitë, produktet dhe çmimet janë demonstrative."
 }
+
