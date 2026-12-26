@@ -5,7 +5,6 @@ import './style.css';
 const assetPath = src => /^https?:\/\//i.test(src) ? src : import.meta.env.BASE_URL + src.replace(/^\/+/, '');
 const Logo=({className='',alt="N’SHOQNI Pub & Kitchen"})=><span className={`brand-logo ${className}`}><img src={assetPath('assets/nshoqni-logo.jpeg')} alt={alt}/></span>;
 const formatPrice = p => Number.isFinite(p.price) ? p.price.toFixed(2)+' €'+(p.unit?' / '+p.unit:'') : 'Çmimi në konfirmim'+(p.unit?' / '+p.unit:'');
-const MIX='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1800&q=85';
 function App(){
  const [data,setData]=useState(null),[category,setCategory]=useState('all'),[page,setPage]=useState('home'),[drawer,setDrawer]=useState(false),[query,setQuery]=useState(''),[detail,setDetail]=useState(null);
  const [favorites,setFavorites]=useState(()=>{try{return JSON.parse(localStorage.getItem('nshoqni-favorites')||'[]')}catch{return[]}});
@@ -16,6 +15,7 @@ function App(){
  const current=data?.categories.find(c=>c.id===category);
  const products=useMemo(()=>data?.products.filter(p=>(category==='all'||p.category===category)&&(page!=='favorites'||favorites.includes(p.id))&&(p.name+' '+p.description).toLowerCase().includes(query.toLowerCase()))||[],[data,category,page,favorites,query]);
  if(!data)return <div className="loading">N’SHOQNI <small>Menu Dixhitale…</small></div>;
+ const MIX=assetPath(data.restaurant.hero||'assets/nshoqni-hero.jpeg');
  const links=[['home','Ballina'],['menu','Menuja'],['categories','Kategoritë'],['offers','Ofertat'],['favorites','Të Preferuarat'],['about','Rreth Nesh'],['contact','Lokacioni & Kontakti']];
  return <><header><button aria-label="Hap menynë" className="icon" onClick={()=>setDrawer(true)}><Menu/></button><button className="brand" onClick={()=>go('home')}><Logo className="logo-header" alt=""/><span>N’SHOQNI<small>PUB & KITCHEN</small></span></button><span className="language">SQ</span></header>
  {drawer&&<div className="shade" onClick={()=>setDrawer(false)}><aside className="drawer" onClick={e=>e.stopPropagation()}><div className="drawerhead"><div className="drawer-brand"><Logo className="logo-header" alt=""/><strong>N’SHOQNI</strong></div><button className="icon" onClick={()=>setDrawer(false)} aria-label="Mbyll"><X/></button></div>{links.map(([id,label])=><button key={id} onClick={()=>go(id,id==='menu'?'all':undefined)}>{label}<ChevronRight size={16}/></button>)}</aside></div>}
