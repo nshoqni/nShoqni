@@ -22,7 +22,7 @@
     },
     {
       "id": "whisky",
-      "name": "Whisky & Premium",
+      "name": "Whisky",
       "hero": "https://images.unsplash.com/photo-1527281400683-1aae777175f8?w=1600&q=85"
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "id": "pos-mjeder",
-      "category": "joalkoolike",
-      "name": "Mjeder",
+      "category": "alkoolike",
+      "name": "Raki e mjedrës",
       "description": "",
       "price": 2,
       "image": null
@@ -343,7 +343,7 @@
     },
     {
       "id": "pos-bayleis",
-      "category": "whisky",
+      "category": "alkoolike",
       "name": "Bayleis",
       "description": "",
       "price": 3,
@@ -351,7 +351,7 @@
     },
     {
       "id": "pos-bombay",
-      "category": "whisky",
+      "category": "alkoolike",
       "name": "Bombay",
       "description": "",
       "price": 3,
@@ -359,7 +359,7 @@
     },
     {
       "id": "pos-campari",
-      "category": "whisky",
+      "category": "alkoolike",
       "name": "Campari",
       "description": "",
       "price": 2.5,
@@ -399,7 +399,7 @@
     },
     {
       "id": "pos-jagermeister",
-      "category": "whisky",
+      "category": "alkoolike",
       "name": "Jägermeister",
       "description": "",
       "price": 3,
@@ -407,7 +407,7 @@
     },
     {
       "id": "pos-kamikaze",
-      "category": "whisky",
+      "category": "alkoolike",
       "name": "Kamikaze",
       "description": "",
       "price": 3,
@@ -415,7 +415,7 @@
     },
     {
       "id": "pos-smirnoff",
-      "category": "whisky",
+      "category": "alkoolike",
       "name": "Smirnoff",
       "description": "",
       "price": 2.5,
@@ -423,7 +423,7 @@
     },
     {
       "id": "pos-stock",
-      "category": "whisky",
+      "category": "alkoolike",
       "name": "Stock",
       "description": "",
       "price": 2.5,
@@ -431,7 +431,7 @@
     },
     {
       "id": "pos-tequila",
-      "category": "whisky",
+      "category": "alkoolike",
       "name": "Tequila",
       "description": "",
       "price": 2.5,
@@ -439,7 +439,7 @@
     },
     {
       "id": "pos-williams",
-      "category": "whisky",
+      "category": "alkoolike",
       "name": "Williams",
       "description": "",
       "price": 3,
