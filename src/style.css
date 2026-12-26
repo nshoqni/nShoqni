@@ -3,3 +3,8 @@
 /* Original N'SHOQNI logo: crop only the surrounding black margin in display, never alter the asset. */
 .brand-logo{position:relative;display:inline-block;overflow:hidden;vertical-align:middle;aspect-ratio: .68;width:var(--logo-width,42px);flex:none;background:#000;line-height:0;isolation:isolate;border-radius:48% / 33%}.brand-logo img{display:block;position:absolute;width:128%;max-width:none;height:auto;left:50%;top:50%;transform:translate(-50%,-50%)}.logo-header{--logo-width:29px}.logo-hero{--logo-width:clamp(125px,19vw,205px);filter:drop-shadow(0 5px 22px #0008)}.logo-footer{--logo-width:64px}.homehero h1.home-logo-title{margin:0 0 12px;line-height:0}.drawer-brand{display:flex;align-items:center;gap:10px}.brand{flex-shrink:1}.homehero .tagline{margin:14px 0 0} @media(max-width:700px){.logo-header{--logo-width:25px}.logo-hero{--logo-width:145px}.brand{gap:7px}.homehero h1.home-logo-title{margin-bottom:8px}}
 
+
+/* Footer social links */
+.footer-socials{display:flex;align-items:center;justify-content:center;gap:clamp(22px,7vw,54px)}
+.footer-socials .social-link{display:grid;place-items:center;width:48px;height:48px;border:1px solid #8c6738;border-radius:50%;color:#f0c984;text-decoration:none;transition:background .2s,color .2s,border-color .2s;flex-shrink:0}
+.footer-socials .social-link:hover,.footer-socials .social-link:focus-visible{background:#e4bc76;color:#1a100a;border-color:#f0c984;outline-offset:4px}

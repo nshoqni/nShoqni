@@ -1,6 +1,6 @@
 import React,{useEffect,useMemo,useState} from 'react';
 import{createRoot}from'react-dom/client';
-import{Menu,X,Heart,Plus,Search,ChevronRight,UtensilsCrossed,Star,Info,MapPin}from'lucide-react';
+import{Menu,X,Heart,Plus,Search,ChevronRight,UtensilsCrossed,Star,Info,MapPin,Facebook,Instagram}from'lucide-react';
 import './style.css';
 const assetPath = src => /^https?:\/\//i.test(src) ? src : import.meta.env.BASE_URL + src.replace(/^\/+/, '');
 const Logo=({className='',alt="N’SHOQNI Pub & Kitchen"})=><span className={`brand-logo ${className}`}><img src={assetPath('assets/nshoqni-logo.jpeg')} alt={alt}/></span>;
@@ -24,7 +24,7 @@ function App(){
  {page==='offers'&&<section className="content standalone"><h1>Ofertat Speciale</h1><div className="offer" style={{backgroundImage:`linear-gradient(90deg,#160e0a,#160e0a30),url('${(data.categories.find(c=>c.id==='skara')?.hero||MIX)}')`}}><h2>Specialiteti i Shtëpisë</h2><button className="gold" onClick={()=>go('menu','skara')}>Shiko Produktet</button></div></section>}
  {page==='about'&&<section className="content standalone center"><Logo className="logo-footer"/><h1>Rreth Nesh</h1><p>N’SHOQNI • PUB & KITCHEN</p><p>{data.restaurant.tagline}</p></section>}
  {page==='contact'&&<section className="content standalone center"><MapPin size={36}/><h1>Lokacioni & Kontakti</h1><p>Informacionet zyrtare të kontaktit do të shtohen në menu.json.</p></section>}</main>
- <footer><Logo className="logo-footer"/><small>{data.notice}</small></footer><nav className="bottom">{[['menu',UtensilsCrossed,'Menu'],['offers',Star,'Ofertat'],['favorites',Heart,'Të Preferuarat'],['about',Info,'Rreth Nesh']].map(([id,Icon,label])=><button key={id} className={page===id?'on':''} onClick={()=>go(id,id==='menu'?'all':undefined)}><Icon size={19}/><span>{label}</span></button>)}</nav>
+ <footer><div className="footer-socials"><a className="social-link" href="https://www.facebook.com/share/19AXQzUS3F/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><Facebook size={24}/></a><Logo className="logo-footer"/><a className="social-link" href="https://www.instagram.com/nshoqni?gwpx=MTFsMXJ5MTBwZTNiZQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><Instagram size={24}/></a></div><small>{data.notice}</small></footer><nav className="bottom">{[['menu',UtensilsCrossed,'Menu'],['offers',Star,'Ofertat'],['favorites',Heart,'Të Preferuarat'],['about',Info,'Rreth Nesh']].map(([id,Icon,label])=><button key={id} className={page===id?'on':''} onClick={()=>go(id,id==='menu'?'all':undefined)}><Icon size={19}/><span>{label}</span></button>)}</nav>
  {detail&&<div className="shade modalshade" onClick={()=>setDetail(null)}><div className="modal" onClick={e=>e.stopPropagation()}><button className="icon close" onClick={()=>setDetail(null)} aria-label="Mbyll"><X/></button><img src={assetPath(detail.image)} alt={detail.name}/><div><h2>{detail.name}</h2><p>{detail.description}</p><strong>{formatPrice(detail)}</strong><button className="gold" onClick={()=>toggle(detail.id)}><Heart size={18}/> Të Preferuarat</button></div></div></div>}</>;
 }
 createRoot(document.getElementById('root')).render(<App/>);
